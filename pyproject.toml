@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cycleramsey-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for the cycle-clique Ramsey theorem R(C_m,K_n)=(m-1)(n-1)+1: backtracking certification, extremal structure at R-1, lemma checks"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["cycleramsey_lab"]
